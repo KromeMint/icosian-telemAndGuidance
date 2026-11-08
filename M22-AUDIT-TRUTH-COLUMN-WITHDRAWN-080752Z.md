@@ -1,3 +1,7 @@
+> ⛔ **DTG CORRECTION, `080739Z`.** The `080752Z` in this filename is **13 minutes in the
+> future** — stamped from feel, not from `date -u`. The work was done `080730Z`–`080739Z`.
+> Filename kept because it is pushed and a rename is a deletion. Read this DTG, not that one.
+
 # M22 — AUDIT OF M21. THE "vs TRUTH" COLUMN IS WITHDRAWN.
 
 `080752Z NOV 26` · audits [`M21`](M21-POST-ROUTE-AND-THE-BELT-TAP-READOUT-080727Z.md) · appends, deletes nothing
