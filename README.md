@@ -30,8 +30,8 @@ present here.** Provenance is by pointer, not by dragging the lane along.
 
 | milestone | DTG | what it established |
 |---|---|---|
-| [`M24`](MILESTONES/) | `~080855Z` | **The native two-body potential is the RESOLVENT — nine literals, rational, exact.** From F3/R6/R7. Not `1/\|Δr\|²`: it changes sign at the belt. |
-| [`M23`](MILESTONES/) | `~080850Z` | The causal field applied to force: the contact term gains **range, 12 → 119 nodes** over 8 graded shells. |
+| [`M24`](MILESTONES/M24-NATIVE-TWO-BODY-IS-THE-RESOLVENT-approx080855Z.md) | `~080855Z` | **The native two-body potential is the RESOLVENT — nine literals, rational, exact.** From F3/R6/R7. Not `1/\|Δr\|²`: it changes sign at the belt. |
+| [`M23`](MILESTONES/M23-CAUSAL-FIELD-APPLIED-TO-FORCE-approx080850Z.md) | `~080850Z` | The causal field applied to force: the contact term gains **range, 12 → 119 nodes** over 8 graded shells. |
 | [`M20` (216 repo)](MILESTONES/M20-CAUSAL-PAIR-216REPO-080831Z.md) | `080831Z` | The **causal / fan-out pair** built into the SPARE slot: 52 LUT, net −65, fmax unchanged, READ-ONLY (32/120 collide). |
 | [`M22`](M22-AUDIT-TRUTH-COLUMN-WITHDRAWN-080752Z.md) | `080752Z` | **Audit of M21 on the CO's four decisive checks. The `vs TRUTH` column is withdrawn; non-accumulation is upheld by slope over all 100 revolutions.** |
 | [`M21`](M21-POST-ROUTE-BELT-TAP-080727Z.md) | `080727Z` | **Post-route fmax for both engines. Position is the Re=0 belt tap, and the certificate is `[1,−φ,1,−1]`.** Retracts two M20 claims. |
