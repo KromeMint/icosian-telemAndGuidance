@@ -14,10 +14,14 @@ Re=0 belt tap; **the `vs TRUTH` accuracy column is WITHDRAWN**; the native two-b
 Six artifacts in this repo carry stamps that were ahead of the clock. The measurements are
 unaffected; the labels are wrong, in the one direction that matters.
 
-⛔⛔ **AND READ THIS BEFORE QUOTING ANY ORBIT NUMBER: THERE IS STILL NO VALID PROPAGATOR TEST.**
-The IAM row of the comparison table calls the same `secular()` and `kep2cart()` as the row it is
-compared against — **the tick never advances state in it** — so it measures the *readout's*
-quantisation, not propagation. A propagator advanced by the tick is the open item.
+⚑⚑ **THERE IS NOW A VALID PROPAGATOR TEST — `M25`, `guidance/tg_tick_propagator.py`.** It
+advances state by the **tick**: 30 literal anchors on mean anomaly, a cubic **difference stack**
+between ticks, integer carry accumulators for secular drift. No `kep2cart`, no Newton at runtime,
+and **no shared function with its reference** (verified by grepping the code with docstrings
+stripped). **At exact tick epochs: 0.165 m, ZERO accumulation over 100 revolutions, ~10 µs
+regardless of span.**
+⛔ The older comparison table further down is still the **readout** measurement — its IAM row
+shares `secular()`/`kep2cart()` with the row it is compared against. Read M25 for propagation.
 
 ⛔ **WHY THIS IS A SUBTREE AND NOT A FULL-HISTORY FORK.** The parent repo tracks 5 files in the
 cryptanalysis-adjacent lane. Carrying them into a repo **labelled guidance** is precisely the
