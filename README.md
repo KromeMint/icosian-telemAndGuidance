@@ -6,8 +6,18 @@ dependency `fib_lane_shift.sv` comes from
 [`icosian-216-coresident`](https://github.com/KromeMint/icosian-216-coresident).
 Repo is **PRIVATE**, matching both parents.
 
-**CURRENT STATE: `M22`, `080752Z NOV 26`.** Post-route numbers measured; position reads off the
-Re=0 belt tap; **the `vs TRUTH` accuracy column is WITHDRAWN** — see the audit.
+**CURRENT STATE: `080906Z NOV 26`.** Post-route numbers measured; position reads off the
+Re=0 belt tap; **the `vs TRUTH` accuracy column is WITHDRAWN**; the native two-body potential is
+**nine literals** derived from the Field Equations' F3/R6/R7.
+
+⛔ **READ [`DTG-CORRECTIONS.md`](DTG-CORRECTIONS.md) BEFORE TRUSTING ANY FILENAME DATE HERE.**
+Six artifacts in this repo carry stamps that were ahead of the clock. The measurements are
+unaffected; the labels are wrong, in the one direction that matters.
+
+⛔⛔ **AND READ THIS BEFORE QUOTING ANY ORBIT NUMBER: THERE IS STILL NO VALID PROPAGATOR TEST.**
+The IAM row of the comparison table calls the same `secular()` and `kep2cart()` as the row it is
+compared against — **the tick never advances state in it** — so it measures the *readout's*
+quantisation, not propagation. A propagator advanced by the tick is the open item.
 
 ⛔ **WHY THIS IS A SUBTREE AND NOT A FULL-HISTORY FORK.** The parent repo tracks 5 files in the
 cryptanalysis-adjacent lane. Carrying them into a repo **labelled guidance** is precisely the
@@ -20,6 +30,9 @@ present here.** Provenance is by pointer, not by dragging the lane along.
 
 | milestone | DTG | what it established |
 |---|---|---|
+| [`M24`](MILESTONES/) | `~080855Z` | **The native two-body potential is the RESOLVENT — nine literals, rational, exact.** From F3/R6/R7. Not `1/\|Δr\|²`: it changes sign at the belt. |
+| [`M23`](MILESTONES/) | `~080850Z` | The causal field applied to force: the contact term gains **range, 12 → 119 nodes** over 8 graded shells. |
+| [`M20` (216 repo)](MILESTONES/M20-CAUSAL-PAIR-216REPO-080831Z.md) | `080831Z` | The **causal / fan-out pair** built into the SPARE slot: 52 LUT, net −65, fmax unchanged, READ-ONLY (32/120 collide). |
 | [`M22`](M22-AUDIT-TRUTH-COLUMN-WITHDRAWN-080752Z.md) | `080752Z` | **Audit of M21 on the CO's four decisive checks. The `vs TRUTH` column is withdrawn; non-accumulation is upheld by slope over all 100 revolutions.** |
 | [`M21`](M21-POST-ROUTE-BELT-TAP-080727Z.md) | `080727Z` | **Post-route fmax for both engines. Position is the Re=0 belt tap, and the certificate is `[1,−φ,1,−1]`.** Retracts two M20 claims. |
 | [`M20`](M20-FOUNDATION-080655Z.md) | `080655Z` | The foundation: `K = 1/R²` from a commutator, GM not external, the native force model, the engines. |
